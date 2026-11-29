@@ -5,8 +5,8 @@
 # `version` and `sha256` are updated after each release by
 # packaging/macos/bump-cask.sh in the keyknob repository.
 cask "keyknob" do
-  version "0.1.3"
-  sha256 "7b92fff2e56f63608c4ad337c0809dbd6bf122e220461d524ce6b7705becdb0f"
+  version "0.2.0"
+  sha256 "e0b803d1295692cec359344ec0dbe022304a00ab32042a15fd6af08fcb3ff093"
 
   url "https://github.com/rajrathi/keyknob/releases/download/v#{version}/Keyknob_#{version}_universal.dmg"
   name "Keyknob"
